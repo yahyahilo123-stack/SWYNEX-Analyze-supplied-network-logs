@@ -1,1 +1,5 @@
-
+asset,total_events,allow,deny,review
+LAB-01,8,1,2,5
+LAB-02,10,5,1,4
+LAB-03,6,1,2,3
+TOTAL,24,7,5,12
