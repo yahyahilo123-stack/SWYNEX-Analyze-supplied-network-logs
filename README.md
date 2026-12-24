@@ -4,7 +4,7 @@ SWYNEX Technologies – Network Log Analysis
 
 This project was completed as part of the SWYNEX Technologies Cyber Security Internship.
 
-The objective was to analyze supplied network logs from an authorized fictional practice environment, group sample events by asset, and identify potential false-positive candidates or inconsistent records for further investigation.
+The objective was to analyze supplied network logs from an authorized fictional practice environment, group events by asset, and identify potential false-positive candidates and inconsistent records.
 
 2. Input Dataset
 
@@ -23,14 +23,14 @@ The analysis uses the supplied "practice-data.csv" file.
 4. Project Files
 
 File| Description
-practice-data.csv| Original supplied dataset
-data-dictionary.csv| Descriptions of dataset fields
-asset_summary.csv| Event counts grouped by asset
-log_analysis.csv| Event-level analysis
-false_positive_review.csv| Potential inconsistencies requiring investigation
-validation-template.csv| Validation test cases
-validation_evidence.md| Validation results and evidence
-assumptions_and_decisions.md| Project assumptions and limitations
+"practice-data.csv"| Original supplied dataset
+"data-dictionary.csv"| Descriptions of dataset fields
+"asset_summary.csv"| Event counts grouped by asset
+"log_analysis.csv"| Event-level analysis
+"false_positive_review.csv"| Potential inconsistencies requiring investigation
+"validation-template.csv"| Validation test cases
+"validation_evidence.md"| Validation results and evidence
+"assumptions_and_decisions.md"| Project assumptions and limitations
 
 5. Key Findings
 
@@ -49,12 +49,12 @@ Three validation cases were prepared:
 - Missing or empty input.
 - Constraint violation.
 
-The normal-input check is marked as passed only after verifying that all 24 event IDs are present exactly once in the analysis output. The other two tests remain untested until performed.
+The normal-input check must be supported by checking that all 24 event IDs appear exactly once in the analysis output. Missing-input and constraint-violation tests remain untested until performed.
 
 7. Limitations
 
-The dataset does not contain confirmed false-positive labels or official security rules. Therefore, potential false positives are documented as investigation candidates rather than confirmed findings.
+The dataset does not contain confirmed false-positive labels or official security rules. Potential false positives are therefore documented as investigation candidates rather than confirmed findings.
 
 8. Security
 
-All work is restricted to the supplied fictional practice dataset. No real client systems, accounts, or production environments were accessed.
+Only supplied fictional practice data was used. No real client systems, accounts, or production environments were accessed.
