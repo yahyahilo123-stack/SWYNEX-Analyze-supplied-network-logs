@@ -1,1 +1,25 @@
-
+event_id,asset,severity,event_type,decision,analyst_observation,review_status
+EVENT-0001,LAB-02,low,access_denied,allow,Different decision from matching EVENT-0002,Review required
+EVENT-0002,LAB-02,low,access_denied,deny,Different decision from matching EVENT-0001,Review required
+EVENT-0003,LAB-01,high,configuration_change,deny,High-severity configuration change recorded as deny,Recorded
+EVENT-0004,LAB-02,high,login,allow,High-severity login recorded as allow,Review required
+EVENT-0005,LAB-03,high,login,deny,High-severity login recorded as deny,Recorded
+EVENT-0006,LAB-03,low,configuration_change,review,Low-severity configuration change requires review,Recorded
+EVENT-0007,LAB-03,medium,configuration_change,allow,Medium-severity configuration change recorded as allow,Recorded
+EVENT-0008,LAB-03,high,configuration_change,review,High-severity configuration change requires review,Recorded
+EVENT-0009,LAB-02,low,access_denied,review,Low-severity access-denied event requires review,Recorded
+EVENT-0010,LAB-02,low,configuration_change,allow,Low-severity configuration change recorded as allow,Recorded
+EVENT-0011,LAB-03,low,access_denied,deny,Low-severity access-denied event recorded as deny,Recorded
+EVENT-0012,LAB-03,high,configuration_change,review,High-severity configuration change requires review,Recorded
+EVENT-0013,LAB-02,high,access_denied,review,High-severity access-denied event requires review,Recorded
+EVENT-0014,LAB-01,high,login,review,High-severity login requires review,Recorded
+EVENT-0015,LAB-02,low,configuration_change,allow,Low-severity configuration change recorded as allow,Recorded
+EVENT-0016,LAB-01,low,configuration_change,deny,Low-severity configuration change recorded as deny,Recorded
+EVENT-0017,LAB-01,high,access_denied,review,High-severity access-denied event requires review,Recorded
+EVENT-0018,LAB-02,low,login,review,Low-severity login requires review,Recorded
+EVENT-0019,LAB-01,medium,configuration_change,review,Medium-severity configuration change requires review,Recorded
+EVENT-0020,LAB-02,high,login,review,High-severity login requires review,Recorded
+EVENT-0021,LAB-01,low,access_denied,review,Low-severity access-denied event requires review,Recorded
+EVENT-0022,LAB-02,high,configuration_change,allow,High-severity configuration change recorded as allow,Review required
+EVENT-0023,LAB-01,medium,configuration_change,review,Medium-severity configuration change requires review,Recorded
+EVENT-0024,LAB-01,medium,access_denied,allow,Access-denied event recorded as allow,Review required
