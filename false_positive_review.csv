@@ -1,1 +1,3 @@
-
+event_id,asset,event_type,severity,decision,analyst_observation,classification
+EVENT-0001,LAB-02,access_denied,low,allow,Same event characteristics as EVENT-0002 but a different decision,Potential inconsistency - investigate
+EVENT-0002,LAB-02,access_denied,low,deny,Same event characteristics as EVENT-0001 but a different decision,Potential inconsistency - investigate
