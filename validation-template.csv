@@ -1,4 +1,4 @@
-test_id,test_case,expected,observed,pass_fail,evidence 
-T01,Normal input,,,, 
-T02,Missing or empty input,,,, 
-T03,Constraint violation,,,,
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,The analysis should contain all 24 original event IDs,The analysis contains 24 event records,Pass,Comparison of practice-data.csv and log_analysis.csv
+T02,Missing or empty input,The analysis should detect missing required fields,No missing fields were found in the supplied dataset; deliberate missing-input test not performed,Not tested,Manual review of practice-data.csv
+T03,Constraint violation,The analysis should identify values outside documented constraints,Official constraints were not supplied; deliberate constraint test not performed,Not tested,Review of data-dictionary.csv and practice-data.csv
